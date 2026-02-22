@@ -1,0 +1,139 @@
+<!DOCTYPE html>  
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Village Community Website</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: Arial, sans-serif; 
+      min-height: 100vh; 
+      display: flex; 
+      flex-direction: column; 
+      background: url("web_background.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+    header { 
+      background: rgba(0,128,0,0.85); 
+      color: white; 
+      text-align: center; 
+      padding: 20px; 
+    }
+    .grid-wrapper {
+      flex: 1; 
+      display: flex;
+      flex-direction: column;
+      justify-content: center; 
+      align-items: center;     
+    }
+    .grid { 
+      display: grid; 
+      grid-template-columns: repeat(2, 400px); 
+      gap: 40px; 
+      margin-bottom: 40px;
+    }
+    .block {
+      width: 400px;
+      height: 400px;
+      background: rgba(255,255,255,0.9); 
+      border-radius: 20px; 
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25); 
+      transition: 0.3s; 
+      text-decoration: none; 
+      color: black;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .block:hover { 
+      background: rgba(230,255,230,0.95); 
+      transform: scale(1.05); 
+    }
+    .block h2 { margin-bottom: 15px; font-size: 24px; }
+    .block p { font-size: 16px; }
+
+    /* Complaint & Feedback Buttons */
+    .button-container {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      margin-bottom: 30px;
+    }
+    .btn {
+      background: #007BFF;
+      color: white;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 10px;
+      font-size: 18px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background: #0056b3;
+      transform: scale(1.05);
+    }
+
+    footer { 
+      background: rgba(34,34,34,0.9); 
+      color: #ccc; 
+      text-align: center; 
+      padding: 20px; 
+    }
+
+    @media (max-width: 900px) {
+      .grid {
+        grid-template-columns: 400px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🌾 Welcome to Our Village 🌾</h1>
+  <p>Community Website</p>
+</header>
+
+<div class="grid-wrapper">
+  <div class="grid">
+    <a href="about.html" class="block">
+      <h2>About Village</h2>
+      <p>History, culture, and details.</p>
+    </a>
+    
+    <a href="notices.html" class="block">
+      <h2>📢 Notices</h2>
+      <p>Announcements and updates.</p>
+    </a>
+    
+    <a href="buy-sell.html" class="block">
+      <h2>🛒 Buy & Sell</h2>
+      <p>Trade items within community.</p>
+    </a>
+    
+    <a href="gallery.html" class="block">
+      <h2>📸 Gallery</h2>
+      <p>Village photos and events.</p>
+    </a>
+  </div>
+
+  <!-- Complaint & Feedback Buttons -->
+  <div class="button-container">
+    <a href="complain.html" class="btn">Complaint</a>
+    <a href="feedback.html" class="btn">Feedback</a>
+  </div>
+</div>
+
+<footer>
+  <p>&copy; 2025 Our Village Community Website</p>
+</footer>
+
+</body>
+</html>
+

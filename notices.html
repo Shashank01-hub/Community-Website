@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Village Notices</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0; 
+      padding: 0; 
+      background: #f9f9f9; 
+      display: flex; 
+      flex-direction: column; 
+      min-height: 100vh; 
+      background: url("notice_background.png") no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header { 
+      background: green; 
+      color: white; 
+      padding: 20px; 
+      text-align: center; 
+    }
+
+    .content {
+      flex: 1; /* take remaining height */
+      display: flex;
+      flex-direction: column;
+      justify-content: center; /* center vertically */
+      align-items: center;     /* center horizontally */
+      padding: 20px;
+    }
+
+    .notice { 
+      background: white; 
+      padding: 15px; 
+      margin: 10px 0; 
+      border-radius: 5px; 
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+      width: 100%;
+      max-width: 500px;
+      text-align: left;
+    }
+
+    a { 
+      display: inline-block; 
+      margin-top: 20px; 
+      text-decoration: none; 
+      color: white; 
+      background: green; 
+      padding: 10px 15px; 
+      border-radius: 5px; 
+    }
+    .notice img{
+      width: 300px;
+      height: 300px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Village Notices</h1>
+  </header>
+
+  <div class="content">
+    <div class="notice">
+      <h3>📢 Village Meeting</h3>
+      <p>Meeting at Panchayat Bhawan on 5th Sept, 5PM.</p>
+      <img src="panchayat_bhavan.jpg" alt="Panchyat Bhawan">
+    </div>
+
+    <div class="notice">
+      <h3>Alert</h3>
+      <p>River level is rising rapidly, kindly be alert and be away from river.</p>
+      <img src="river_level2.jpg" alt="river level">
+    </div>
+
+    <div class="notice">
+      <h3>Alert</h3>
+      <p>River road under construction!</p>
+      <img src="under_construction.jpg" alt="Panchyat Bhawan">
+    </div>
+
+    <a href="index.html">⬅ Back to Home</a>
+  </div>
+</body>
+</html>

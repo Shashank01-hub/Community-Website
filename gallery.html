@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Village Gallery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      background: url("gallery_background.png") no-repeat center center fixed;
+      background-size: cover;
+    }
+  
+
+    header {
+      background: green;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .main-content {
+      flex: 1; /* take available height */
+      display: flex;
+      flex-direction: column;
+      justify-content: center; /* center vertically */
+      align-items: center;     /* center horizontally */
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .gallery img {
+      width: 600px;
+      height: 600px;
+      object-fit: contain;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    a {
+      text-decoration: none;
+      color: white;
+      background: green;
+      padding: 10px 15px;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Village Gallery</h1>
+  </header>
+
+  <div class="main-content">
+    <div class="gallery">
+      <img src="primary_school.jpg" alt="Primary School">
+      <img src="festival2.jpg" alt="Panchyat Bhawan">
+      <img src="festival1.jpg" alt="Primary School">
+      <img src="river_view.jpg" alt="River View">
+    </div>
+    <a href="index.html">⬅ Back to Home</a>
+  </div>
+</body>
+</html>
